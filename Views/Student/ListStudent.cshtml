@@ -1,0 +1,34 @@
+﻿
+
+
+@model List<MvcStudentProject2.Models.Student>
+@{
+    ViewBag.Title = "ListStdent";
+}
+<h2>ListStudent</h2>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Student id</th>
+            <th>Student name </th>
+            <th>Student age</th>
+            <th>Student Email</th>
+            <th>Entrollment Date</th>
+        </tr>
+
+    </thead>
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.studentid </td>
+                <td>@student.Name</td>
+                <td>@student.Age</td>
+                <td>@student.Email</td>
+                <td>@student.EnrollmentDate.ToShortDateString()</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
